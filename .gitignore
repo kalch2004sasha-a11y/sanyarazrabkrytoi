@@ -2,3 +2,8 @@
 *.tmp
 *.bak
 Thumbs.db
+
+.env
+.env.*
+*.pem
+*.key
